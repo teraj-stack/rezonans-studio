@@ -1,0 +1,6 @@
+{
+  "name": "Rezonans Studio",
+  "description": "Syntezator niskich tonów z trójwymiarową membraną akustyczną, edytorem obwiedni ADSR, rackiem wtyczek VST, dźwiękiem przestrzennym 3D, modułem analizy AI oraz eksportem WAV i MIDI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
